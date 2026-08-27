@@ -1,0 +1,6 @@
+{
+  "name": "Student Performance Analytics Dashboard",
+  "description": "Exploratory Data Analysis (EDA) on student academic data to discover correlations between attendance, study hours, and exam performance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

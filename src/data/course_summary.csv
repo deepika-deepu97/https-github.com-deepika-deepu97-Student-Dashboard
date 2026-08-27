@@ -1,0 +1,7 @@
+course,student_count,avg_attendance,avg_study_hours,avg_exam_score,pass_percentage
+"Business Analytics",85,70.72,5.07,69.00,98.82
+"Information Technology",84,71.95,4.97,70.14,98.81
+"Electrical Engineering",93,70.45,5.23,70.37,100.00
+"Mechanical Engineering",83,73.21,5.21,70.20,100.00
+"Computer Science",71,73.62,4.94,70.76,100.00
+"Data Science",84,71.96,4.72,68.38,100.00

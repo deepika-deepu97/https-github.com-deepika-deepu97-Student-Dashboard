@@ -1,0 +1,501 @@
+student_id,name,age,city,course,daily_study_hours,attendance_percent,exam_score,enrollment_date,performance_level,study_efficiency
+STU1001,"Jun Tanaka",25,"Seattle","Business Analytics",6.8,77.2,74,2024-10-20,Good,1.01
+STU1002,"Alexander Nair",25,"San Francisco","Information Technology",2.5,52.3,52,2024-02-13,Average,1.73
+STU1003,"Emily Harris",23,"New York","Business Analytics",7.1,68.4,81,2023-11-14,Excellent,1.07
+STU1004,"Oliver Takahashi",19,"Philadelphia","Electrical Engineering",3.3,46.6,57,2023-08-27,Average,1.5
+STU1005,"Emily Sharma",18,"New York","Mechanical Engineering",7.3,92.2,87,2024-02-27,Excellent,1.12
+STU1006,"Rohan Taylor",22,"Dallas","Electrical Engineering",5.6,86.2,86,2024-08-09,Excellent,1.41
+STU1007,"Kabir Lewis",19,"San Diego","Computer Science",1.3,70,51,2023-12-02,Average,2.83
+STU1008,"Alexander Martin",22,"Dallas","Data Science",1.8,70.5,59,2023-06-15,Average,2.57
+STU1009,"Jackson Watanabe",25,"New York","Computer Science",3.4,71,66,2023-02-03,Good,1.69
+STU1010,"Chen Harris",22,"Denver","Information Technology",5.6,70.7,76,2024-04-19,Good,1.25
+STU1011,"Xiu Ramirez",24,"Los Angeles","Electrical Engineering",6.8,72.6,77,2024-07-22,Good,1.05
+STU1012,"Sofia Patel",20,"Los Angeles","Data Science",5.2,54.1,64,2024-01-11,Average,1.12
+STU1013,"Mila Hernandez",24,"Atlanta","Computer Science",4.7,80.2,78,2024-02-09,Good,1.5
+STU1014,"Mateo Singh",22,"Houston","Electrical Engineering",2.9,76.2,67,2024-02-08,Good,1.97
+STU1015,"Charlotte Anderson",21,"Phoenix","Business Analytics",7.6,67.1,75,2024-12-23,Good,0.93
+STU1016,"Mariana Thomas",23,"Phoenix","Information Technology",3.3,76.2,60,2023-02-17,Average,1.58
+STU1017,"Elizabeth Thompson",21,"Dallas","Electrical Engineering",2.7,58.6,57,2023-09-17,Average,1.78
+STU1018,"Charlotte Martin",24,"Chicago","Electrical Engineering",7.3,87.5,81,2024-05-26,Excellent,1.04
+STU1019,"Valentina Martin",22,"Dallas","Data Science",6.2,90,81,2023-12-03,Excellent,1.21
+STU1020,"Abigail Taylor",25,"Boston","Mechanical Engineering",3,51.4,53,2024-11-10,Average,1.51
+STU1021,"Noah Sanchez",25,"Philadelphia","Data Science",1.1,92.7,65,2024-12-08,Good,4.06
+STU1022,"Lucia Johnson",20,"Philadelphia","Business Analytics",1.9,45.2,48,2023-01-11,Poor,2
+STU1023,"Charlotte Chen",22,"Chicago","Data Science",8.3,86,85,2024-04-02,Excellent,0.97
+STU1024,"Matthew Lopez",22,"San Diego","Information Technology",1.5,60.3,55,2024-03-15,Average,2.75
+STU1025,"Camila Deshmukh",19,"Phoenix","Data Science",3.2,81.3,63,2023-02-02,Average,1.7
+STU1026,"Dev Liu",18,"Dallas","Electrical Engineering",7.4,86,90,2024-06-11,Excellent,1.14
+STU1027,"Wei Davis",19,"New York","Data Science",5.2,75.8,67,2024-11-06,Good,1.18
+STU1028,"Avery Wilson",25,"Denver","Data Science",6.6,67.7,73,2024-08-21,Good,1.03
+STU1029,"Ethan Watanabe",25,"Dallas","Business Analytics",4.9,83,68,2024-01-25,Good,1.26
+STU1030,"Hao Watanabe",20,"Austin","Electrical Engineering",8.8,62.7,88,2023-04-26,Excellent,0.95
+STU1031,"Amelia Brown",19,"Austin","Information Technology",9,90,95,2024-03-27,Excellent,1
+STU1032,"Emily Gonzalez",24,"Dallas","Data Science",5.6,54.2,68,2024-06-03,Good,1.11
+STU1033,"Amelia Zhang",23,"Atlanta","Information Technology",1.2,52.4,49,2023-04-06,Poor,2.88
+STU1034,"Henry Rao",20,"Houston","Information Technology",6.9,71.7,76,2024-07-09,Good,1.03
+STU1035,"Alejandro Singh",19,"Phoenix","Business Analytics",6,85.4,79,2024-06-19,Good,1.22
+STU1036,"Abigail Zhang",24,"Philadelphia","Mechanical Engineering",2.8,76.5,64,2023-04-21,Average,1.94
+STU1037,"Samuel Suzuki",19,"Phoenix","Electrical Engineering",4.9,98.3,82,2023-01-11,Excellent,1.52
+STU1038,"Lucas Watanabe",24,"Philadelphia","Information Technology",2.8,45.9,48,2023-07-04,Poor,1.45
+STU1039,"Elena Perez",19,"Austin","Computer Science",2.4,58.5,55,2023-12-28,Average,1.9
+STU1040,"Alexander Jones",19,"Philadelphia","Computer Science",7.9,93.3,94,2023-05-21,Excellent,1.12
+STU1041,"Xiu Lopez",18,"Houston","Information Technology",8.7,75.3,91,2024-05-04,Excellent,0.99
+STU1040,"Oliver Brown",22,"Phoenix","Computer Science",4.7,83.9,78,2023-10-18,Good,1.5
+STU1043,"Evelyn Zhang",18,"San Francisco","Business Analytics",4.4,88.1,69,2023-02-28,Good,1.41
+STU1044,"Mateo Thompson",22,"Dallas","Computer Science",4.3,97.1,79,2024-06-05,Good,1.65
+STU1045,"Charlotte Martin",21,"San Francisco","Data Science",6.3,76.1,76,2023-06-07,Good,1.12
+STU1046,"Hao Liu",19,"Seattle","Business Analytics",7.1,60.3,77,2023-12-21,Good,1.01
+STU1047,"Oliver Jones",18,"Atlanta","Data Science",2.4,88.8,68,2023-05-25,Good,2.34
+STU1048,"Benjamin Chen",20,"Chicago","Computer Science",3.8,66.7,56,2023-06-10,Average,1.3
+STU1049,"Hao Sato",20,"Phoenix","Information Technology",4.6,95.4,85,2023-04-15,Excellent,1.67
+STU1050,"Lucia Singh",18,"Denver","Electrical Engineering",7.6,81.8,87,2023-09-24,Excellent,1.07
+STU1051,"Lucas Thompson",25,"San Antonio","Data Science",2.1,87.2,63,2024-07-16,Average,2.42
+STU1052,"Mei Brown",25,"Chicago","Information Technology",1.7,62.8,49,2023-10-26,Poor,2.23
+STU1053,"Amelia Zhang",25,"San Francisco","Computer Science",8.6,53.7,84,2023-02-19,Excellent,0.92
+STU1054,"Benjamin Moore",23,"San Diego","Data Science",5.6,61.1,62,2024-02-13,Average,1.02
+STU1055,"James Anderson",23,"San Francisco","Data Science",3,48.1,52,2024-01-16,Average,1.49
+STU1056,"Xiu Anderson",22,"Atlanta","Data Science",1.9,90,61,2024-02-25,Average,2.54
+STU1057,"Elizabeth Wilson",21,"Denver","Business Analytics",3.1,73.8,64,2024-10-18,Average,1.78
+STU1058,"Valentina Brown",19,"Houston","Electrical Engineering",5.2,82.8,72,2023-08-01,Good,1.26
+STU1059,"Kabir Lee",21,"Chicago","Mechanical Engineering",8.4,60.2,76,2024-05-03,Good,0.85
+STU1060,"Chen Tanaka",21,"Los Angeles","Computer Science",7.3,49,70,2024-03-19,Good,0.9
+STU1061,"Hao Liu",24,"Dallas","Electrical Engineering",4.9,90.4,83,2023-02-24,Excellent,1.54
+STU1062,"Mei Watanabe",18,"Philadelphia","Mechanical Engineering",8.6,49.7,73,2024-04-25,Good,0.8
+STU1063,"Ella Clark",22,"Seattle","Computer Science",6.7,72,78,2024-12-05,Good,1.08
+STU1064,"Elizabeth Robinson",21,"Austin","Electrical Engineering",6.8,48.4,61,2024-02-18,Average,0.84
+STU1065,"Oliver Lopez",18,"Chicago","Electrical Engineering",7.3,90.1,83,2023-08-23,Excellent,1.06
+STU1066,"Ananya Williams",19,"Dallas","Mechanical Engineering",6.2,66.3,67,2024-08-19,Good,1
+STU1067,"Dev Sanchez",21,"Atlanta","Business Analytics",7.6,96.2,90,2023-03-28,Excellent,1.11
+STU1068,"Amelia Jones",18,"San Francisco","Information Technology",1,50.9,40,2023-12-15,Poor,2.67
+STU1069,"Aarav Zhang",25,"Atlanta","Mechanical Engineering",2.3,63.6,60,2023-09-23,Average,2.14
+STU1070,"Aiden Taylor",21,"San Francisco","Electrical Engineering",3.9,49.4,52,2024-12-14,Average,1.18
+STU1071,"David Johnson",22,"Dallas","Electrical Engineering",2.5,71.5,57,2024-09-16,Average,1.9
+STU1072,"Aiden Singh",22,"Dallas","Electrical Engineering",7.7,95.2,92,2024-10-03,Excellent,1.12
+STU1073,"Jun Walker",18,"San Diego","Electrical Engineering",8.4,47.5,76,2024-12-19,Good,0.85
+STU1074,"Kabir Patel",20,"Philadelphia","Business Analytics",8.4,75.6,94,2024-08-15,Excellent,1.06
+STU1075,"Chen Johnson",21,"San Francisco","Computer Science",3.1,84.7,66,2023-08-06,Good,1.83
+STU1076,"Mason Li",25,"New York","Data Science",1.8,67.9,59,2023-10-06,Average,2.57
+STU1077,"Aiden Harris",23,"New York","Information Technology",7.4,94.5,93,2024-04-27,Excellent,1.18
+STU1078,"Daniel White",20,"Seattle","Computer Science",1.2,63.5,45,2024-08-18,Poor,2.65
+STU1079,"Joseph Wang",22,"Los Angeles","Electrical Engineering",4.8,88.2,76,2024-01-17,Good,1.43
+STU1080,"Wei Rodriguez",21,"Chicago","Electrical Engineering",4.2,51.8,64,2024-02-14,Average,1.36
+STU1081,"Scarlett Walker",22,"San Diego","Information Technology",6.5,63.3,75,2023-05-01,Good,1.07
+STU1082,"Isha Miller",22,"Philadelphia","Information Technology",5.9,85.9,77,2024-04-13,Good,1.2
+STU1083,"Ethan Wilson",18,"Phoenix","Data Science",3.4,86.9,70,2024-11-19,Good,1.79
+STU1084,"Alejandro Smith",25,"Denver","Business Analytics",7.9,61.4,73,2024-08-27,Good,0.87
+STU1085,"Lucas Miller",21,"Philadelphia","Data Science",1.9,92.5,67,2023-01-11,Good,2.79
+STU1086,"Aria Jackson",18,"Los Angeles","Data Science",1.7,69.5,61,2024-01-03,Average,2.77
+STU1087,"Lucia Wilson",18,"Phoenix","Business Analytics",1.9,89.4,61,2024-09-27,Average,2.54
+STU1088,"Samuel Sanchez",25,"Boston","Business Analytics",5.4,85.5,74,2023-01-27,Good,1.25
+STU1089,"Diya Williams",19,"New York","Computer Science",3.8,84.9,74,2024-04-11,Good,1.72
+STU1090,"Sophia Chen",20,"San Diego","Mechanical Engineering",1.2,70.7,56,2024-06-19,Average,3.29
+STU1091,"Matthew Takahashi",21,"San Francisco","Computer Science",5.2,96.3,83,2023-10-20,Excellent,1.46
+STU1092,"James Zhang",25,"Seattle","Electrical Engineering",6.3,56.6,70,2023-01-02,Good,1.03
+STU1093,"James Singh",21,"San Francisco","Business Analytics",2.5,91,61,2024-04-19,Average,2.03
+STU1094,"Daniel Iyer",23,"Boston","Business Analytics",5.8,48.5,61,2024-11-09,Average,0.97
+STU1095,"Valentina Harris",25,"Denver","Mechanical Engineering",5.8,70.3,66,2024-01-21,Good,1.05
+STU1096,"Lin Williams",25,"Philadelphia","Information Technology",2.4,73.6,64,2024-11-15,Average,2.21
+STU1097,"Liam Tanaka",19,"Dallas","Electrical Engineering",4,81.6,64,2023-10-08,Average,1.42
+STU1098,"Santiago Lee",23,"Denver","Information Technology",7.2,49.3,71,2024-11-01,Good,0.92
+STU1099,"Rohan Robinson",22,"Chicago","Electrical Engineering",5.6,50.1,65,2024-10-23,Good,1.07
+STU1100,"Hao Lewis",22,"New York","Information Technology",4.3,65,62,2024-04-06,Average,1.29
+STU1101,"Hao Gonzalez",24,"San Antonio","Business Analytics",6.9,79.2,87,2023-12-13,Excellent,1.18
+STU1102,"Xiu Suzuki",23,"Los Angeles","Electrical Engineering",8.9,52,72,2024-07-03,Good,0.77
+STU1103,"Kabir Sharma",21,"Seattle","Information Technology",3.5,84.3,73,2023-11-20,Good,1.82
+STU1104,"Elena Robinson",25,"Los Angeles","Mechanical Engineering",1.8,83.5,61,2024-01-17,Average,2.65
+STU1105,"David Lewis",25,"Austin","Business Analytics",8.8,56.7,82,2023-09-01,Excellent,0.88
+STU1106,"Valentina Robinson",19,"Philadelphia","Data Science",6.3,63,78,2024-01-09,Good,1.15
+STU1107,"Chen Smith",23,"San Antonio","Business Analytics",4.4,93.7,71,2023-09-04,Good,1.45
+STU1108,"Mei Rodriguez",25,"Philadelphia","Electrical Engineering",2,95.8,74,2024-01-05,Good,2.96
+STU1109,"Jun Smith",23,"Philadelphia","Mechanical Engineering",1.3,86.6,59,2024-07-19,Average,3.28
+STU1110,"Alejandro Jones",21,"New York","Electrical Engineering",3.4,87.2,65,2024-05-15,Good,1.67
+STU1111,"Ananya Thomas",20,"Atlanta","Information Technology",1.1,92.8,65,2024-12-02,Good,4.06
+STU1112,"Rohan Harris",20,"Philadelphia","Information Technology",1.1,78.6,59,2024-11-09,Average,3.69
+STU1113,"Elijah Lee",18,"Dallas","Electrical Engineering",3.5,95.6,71,2024-10-13,Good,1.77
+STU1114,"Emily Ramirez",23,"Denver","Business Analytics",3,79.2,62,2024-01-09,Average,1.77
+STU1115,"  Camila Walker  ",24,"Atlanta","Business Analytics",2.5,70.4,59,2023-07-24,Average,1.97
+STU1116,"Kabir Lewis",24,"San Diego","Information Technology",1.4,96.4,59,2024-06-13,Average,3.11
+STU1117,"Dev Harris",21,"Seattle","Mechanical Engineering",4.1,86.4,73,2024-01-14,Good,1.59
+STU1118,"Ethan Li",22,"Austin","Information Technology",2.1,93.6,66,2024-04-24,Good,2.54
+STU1119,"Arjun Davis",22,"San Antonio","Information Technology",1.7,67.1,48,2024-01-04,Poor,2.18
+STU1120,"Sakura Gupta",20,"Houston","Information Technology",1.2,92,67,2024-05-06,Good,3.94
+STU1121,"Liam Brown",20,"Los Angeles","Mechanical Engineering",4.5,71.7,74,2023-07-26,Good,1.48
+STU1122,"Jun Singh",24,"San Francisco","Mechanical Engineering",1.1,93.1,56,2024-01-01,Average,3.5
+STU1123,"Isabella Iyer",24,"Denver","Business Analytics",7,73.5,85,2023-08-01,Excellent,1.13
+STU1124,"Lin Walker",21,"San Francisco","Electrical Engineering",6.5,90.1,87,2023-01-18,Excellent,1.24
+STU1125,"Jun Takahashi",18,"Seattle","Information Technology",4.3,98,76,2023-01-22,Good,1.58
+STU1126,"Scarlett Anderson",22,"Chicago","Data Science",2.1,62.4,47,2024-07-16,Poor,1.81
+STU1127,"James Jones",24,"Boston","Business Analytics",4.7,72.4,64,2024-03-15,Average,1.23
+STU1128,"Evelyn Martinez",25,"Phoenix","Information Technology",7.9,59.3,79,2024-08-26,Good,0.94
+STU1129,"Mei Tanaka",19,"Seattle","Data Science",7.1,90.1,84,2023-06-10,Excellent,1.11
+STU1130,"Diya Davis",25,"Atlanta","Data Science",3.8,50.1,49,2023-09-07,Poor,1.14
+STU1131,"Victoria Gonzalez",18,"Chicago","Computer Science",8.6,62.4,82,2023-06-03,Excellent,0.9
+STU1132,"Kabir Liu",19,"Phoenix","Data Science",2.9,80.2,68,2024-03-28,Good,2
+STU1133,"Mariana Taylor",19,"Chicago","Mechanical Engineering",8.4,54.7,84,2024-03-10,Excellent,0.94
+STU1134,"Ella Patel",25,"San Francisco","Information Technology",3,85,67,2024-01-23,Good,1.91
+STU1135,"Camila Thomas",19,"Houston","Information Technology",1.9,64.2,51,2024-03-03,Average,2.13
+STU1136,"Oliver Lopez",21,"Chicago","Electrical Engineering",7.2,63.6,75,2024-02-13,Good,0.97
+STU1137,"Alexander Li",20,"Philadelphia","Data Science",3.9,50.4,53,2023-12-20,Average,1.2
+STU1138,"Kenji Lee",24,"Phoenix","Electrical Engineering",8.9,73.6,90,2024-02-06,Excellent,0.96
+STU1139,"Mila Perez",18,"Philadelphia","Information Technology",4.8,54.5,68,2024-02-02,Good,1.28
+STU1140,"Yuki Nair",22,"Denver","Mechanical Engineering",7.9,98.2,94,2023-11-11,Excellent,1.12
+STU1141,"Sneha Suzuki",22,"San Francisco","Mechanical Engineering",4.6,85.8,67,2023-06-27,Good,1.31
+STU1142,"Yuki Clark",23,"San Antonio","Data Science",6,58.7,66,2023-11-24,Good,1.02
+STU1143,"Wei Sharma",20,"San Francisco","Computer Science",3.6,97.8,75,2023-04-10,Good,1.83
+STU1144,"Mia Thomas",18,"Denver","Mechanical Engineering",1.5,78.5,53,2024-11-25,Average,2.65
+STU1145,"Victoria Jones",25,"Atlanta","Business Analytics",7.4,53.7,78,2024-10-09,Good,0.99
+STU1146,"Priya Martinez",20,"San Antonio","Electrical Engineering",3.7,80.9,75,2024-10-07,Good,1.79
+STU1147,"Emma Gonzalez",25,"San Diego","Mechanical Engineering",4.5,82.9,75,2023-12-16,Good,1.5
+STU1148,"Elena Singh",21,"Philadelphia","Mechanical Engineering",5.7,71.2,71,2024-07-03,Good,1.15
+STU1149,"Chen Chen",18,"Boston","Data Science",5,78.8,74,2024-01-18,Good,1.35
+STU1150,"Ying Anderson",23,"Austin","Information Technology",2.1,76.8,54,2024-03-18,Average,2.08
+STU1151,"Ethan Li",22,"Philadelphia","Data Science",5.5,88.5,77,2024-09-22,Good,1.28
+STU1152,"Noah Patel",25,"San Antonio","Information Technology",4,69,69,2023-07-03,Good,1.53
+STU1153,"Benjamin Johnson",25,"Austin","Mechanical Engineering",7,91.6,83,2023-04-18,Excellent,1.11
+STU1154,"Oliver Perez",19,"Dallas","Business Analytics",3.6,83.2,66,2023-12-26,Good,1.61
+STU1155,"Lin Verma",24,"Chicago","Mechanical Engineering",5.4,83.2,75,2023-11-07,Good,1.27
+STU1156,"Chen Williams",19,"Houston","Electrical Engineering",7.9,50.7,70,2024-10-04,Good,0.83
+STU1157,"Rohan Singh",23,"Dallas","Data Science",4.5,86.8,81,2024-09-04,Excellent,1.62
+STU1158,"Xiu Singh",19,"Dallas","Data Science",5.9,98.7,90,2024-08-18,Excellent,1.41
+STU1159,"Ethan Wang",19,"San Francisco","Data Science",1.5,93.7,58,2024-03-22,Average,2.9
+STU1160,"Xiu Jackson",24,"Denver","Electrical Engineering",4.9,76.7,76,2023-08-27,Good,1.41
+STU1161,"Mateo Taylor",22,"Los Angeles","Data Science",2.2,93.1,67,2023-06-24,Good,2.48
+STU1162,"Arjun Gonzalez",21,"San Antonio","Electrical Engineering",8.3,90,88,2024-03-03,Excellent,1
+STU1163,"Santiago Chen",25,"New York","Business Analytics",1.5,84.6,60,2024-04-01,Average,3
+STU1164,"Hao Miller",23,"San Antonio","Business Analytics",6.9,97.9,87,2024-11-13,Excellent,1.18
+STU1165,"Mason Robinson",22,"Houston","Business Analytics",1.2,71.3,46,2023-05-20,Poor,2.71
+STU1166,"Reyansh Martinez",24,"Boston","Mechanical Engineering",7,87.8,87,2023-04-25,Excellent,1.16
+STU1167,"Emma Verma",25,"Chicago","Data Science",8.7,90.6,97,2024-06-03,Excellent,1.05
+STU1168,"Liam Ramirez",18,"Atlanta","Mechanical Engineering",8.7,68.9,84,2023-03-05,Excellent,0.91
+STU1169,"James Sanchez",25,"San Diego","Electrical Engineering",2.1,63.8,54,2023-03-04,Average,2.08
+STU1170,"Arjun Clark",25,"Seattle","Electrical Engineering",4.2,48.6,51,2024-11-09,Average,1.09
+STU1171,"Emma Gupta",22,"San Francisco","Information Technology",3.5,60.4,63,2023-04-02,Average,1.57
+STU1172,"Ethan Ramirez",25,"San Francisco","Mechanical Engineering",7.3,98.3,87,2023-08-10,Excellent,1.12
+STU1173,"Daniel Thomas",20,"San Francisco","Mechanical Engineering",6.2,57.5,68,2024-08-19,Good,1.01
+STU1174,"Kabir Walker",22,"Chicago","Business Analytics",6.2,77.2,83,2023-05-28,Excellent,1.24
+STU1175,"Mateo Suzuki",20,"Austin","Business Analytics",3.4,60.6,62,2023-02-03,Average,1.59
+STU1176,"Chen Robinson",24,"Houston","Computer Science",3.3,94.8,79,2023-05-22,Good,2.08
+STU1177,"Jackson Suzuki",24,"San Francisco","Information Technology",5.7,97,78,2023-11-15,Good,1.26
+STU1178,"Mariana Miller",24,"Chicago","Computer Science",3.1,90.3,66,2023-04-01,Good,1.83
+STU1179,"Samuel Li",23,"Chicago","Data Science",8.1,84,89,2024-07-07,Excellent,1.03
+STU1180,"Ethan Garcia",24,"San Francisco","Electrical Engineering",6.4,97.1,81,2023-06-07,Excellent,1.17
+STU1181,"Jun Sato",24,"Los Angeles","Business Analytics",2.9,56.9,47,2024-09-18,Poor,1.38
+STU1182,"Mason Liu",24,"San Antonio","Mechanical Engineering",1.4,56.5,47,2024-11-17,Poor,2.47
+STU1183,"Mason Watanabe",19,"Denver","Business Analytics",5.2,55.1,61,2023-08-21,Average,1.07
+STU1184,"Samuel Lewis",18,"New York","Mechanical Engineering",7.7,45.8,72,2023-12-16,Good,0.88
+STU1185,"Mia Gonzalez",23,"San Diego","Data Science",3.7,97.9,77,2023-11-13,Good,1.83
+STU1186,"Mason Singh",20,"New York","Electrical Engineering",6.6,56.5,72,2024-01-18,Good,1.01
+STU1187,"Mila Liu",19,"Dallas","Mechanical Engineering",5.9,88.7,85,2024-08-11,Excellent,1.33
+STU1188,"Oliver Moore",24,"Los Angeles","Mechanical Engineering",3.8,77.7,65,2024-03-12,Good,1.51
+STU1189,"Arjun Gonzalez",18,"Houston","Data Science",7.2,78.7,82,2024-04-12,Excellent,1.06
+STU1190,"Xiu Lewis",22,"Houston","Information Technology",2.4,54.9,55,2024-04-19,Average,1.9
+STU1191,"Mariana Takahashi",24,"Austin","Mechanical Engineering",6.4,81.3,78,2024-05-01,Good,1.13
+STU1192,"Sebastian Brown",25,"San Francisco","Data Science",3.9,45.3,51,2024-11-21,Average,1.16
+STU1193,"Mariana Chen",24,"Austin","Electrical Engineering",1.7,83.9,63,2024-06-28,Average,2.86
+STU1194,"Sneha Martin",20,"Denver","Electrical Engineering",8,86.4,85,2023-12-25,Excellent,1
+STU1195,"Mateo Nair",20,"Denver","Business Analytics",1.3,95.8,70,2023-06-06,Good,3.89
+STU1196,"Kabir Deshmukh",23,"Philadelphia","Mechanical Engineering",8.6,45.4,76,2023-11-28,Good,0.84
+STU1197,"James Harris",24,"Chicago","Data Science",5.4,70.3,69,2024-07-16,Good,1.17
+STU1198,"Sofia Takahashi",18,"San Antonio","Electrical Engineering",3.9,45.7,58,2024-07-09,Average,1.32
+STU1199,"Xiu Lewis",23,"New York","Mechanical Engineering",3.7,78.7,66,2024-01-05,Good,1.57
+STU1200,"Evelyn Nair",25,"Phoenix","Computer Science",3.2,64.6,60,2024-10-19,Average,1.62
+STU1201,"Olivia Johnson",22,"Philadelphia","Mechanical Engineering",8.5,88.4,94,2023-11-21,Excellent,1.04
+STU1202,"Elizabeth Suzuki",20,"Houston","Mechanical Engineering",7.6,53.4,75,2024-07-05,Good,0.93
+STU1203,"Charlotte Nair",20,"Denver","Data Science",6.1,46.7,63,2023-03-21,Average,0.95
+STU1204,"Isabella Deshmukh",22,"Los Angeles","Computer Science",3.8,93.5,78,2024-10-28,Good,1.81
+STU1205,"Henry Moore",20,"San Diego","Information Technology",1.1,55,49,2024-11-16,Poor,3.06
+STU1206,"Ananya Jones",22,"Houston","Computer Science",2.8,48.3,48,2024-05-13,Poor,1.45
+STU1207,"Harper Rao",22,"Philadelphia","Mechanical Engineering",2.4,92.5,74,2024-02-20,Good,2.55
+STU1208,"Isha Clark",18,"Philadelphia","Business Analytics",4.8,60.9,64,2023-10-26,Average,1.21
+STU1209,"Lucas Moore",19,"Houston","Data Science",5.9,46.7,58,2024-12-08,Average,0.91
+STU1210,"Hiroshi White",18,"Boston","Information Technology",8.9,62.9,87,2023-04-12,Excellent,0.93
+STU1211,"Alejandro Smith",20,"Dallas","Information Technology",7.4,48.8,68,2023-10-23,Good,0.86
+STU1212,"Ella Jones",23,"Phoenix","Mechanical Engineering",4.1,73.4,62,2023-06-25,Average,1.35
+STU1213,"Kenji Ramirez",24,"Austin","Data Science",4.2,90.1,78,2023-12-22,Good,1.66
+STU1214,"Mila Martin",22,"Dallas","Business Analytics",5.5,50,68,2023-05-24,Good,1.13
+STU1215,"Lin Wang",24,"Los Angeles","Computer Science",2,52.1,43,2023-06-23,Poor,1.72
+STU1216,"Carlos Lewis",19,"Denver","Electrical Engineering",8.7,97.7,99,2023-08-09,Excellent,1.08
+STU1217,"Lin Lopez",21,"San Francisco","Computer Science",3.8,96,79,2024-04-18,Good,1.84
+STU1218,"Abigail Perez",18,"Los Angeles","Electrical Engineering",4.4,68.1,68,2023-08-18,Good,1.39
+STU1219,"Ying Miller",18,"Seattle","Mechanical Engineering",3.2,63.2,61,2024-12-17,Average,1.65
+STU1220,"Emma Garcia",21,"Philadelphia","Data Science",7,56.5,72,2024-01-20,Good,0.96
+STU1221,"Ethan Rodriguez",25,"New York","Computer Science",7.8,45,67,2024-06-27,Good,0.81
+STU1222,"Emma Deshmukh",23,"Chicago","Mechanical Engineering",8.4,72.1,89,2024-07-08,Excellent,1
+STU1223,"Emily Sharma",20,"Philadelphia","Data Science",3.7,70.8,67,2024-02-18,Good,1.6
+STU1224,"Xiu Nair",19,"Philadelphia","Electrical Engineering",1,68.3,50,2023-07-11,Average,3.33
+STU1225,"Diya Miller",25,"San Antonio","Business Analytics",4.8,47.8,57,2024-11-25,Average,1.08
+STU1226,"Sebastian Martin",22,"San Diego","Information Technology",6.6,62.5,67,2024-04-02,Good,0.94
+STU1227,"Ella Rao",21,"Seattle","Computer Science",4.7,61.5,70,2024-07-13,Good,1.35
+STU1228,"Joseph Iyer",19,"Philadelphia","Mechanical Engineering",5.3,76,67,2024-08-01,Good,1.16
+STU1229,"Carlos Li",23,"Philadelphia","Information Technology",4.4,63.1,70,2024-12-15,Good,1.43
+STU1230,"Liam Rao",18,"Chicago ","Information Technology",7.4,56,70,2023-11-22,Good,0.89
+STU1231,"Noah Gonzalez",19,"Philadelphia","Business Analytics",6.4,79.9,80,2024-05-08,Excellent,1.16
+STU1232,"Sakura Suzuki",20,"Austin","Electrical Engineering",1.7,50,40,2024-11-19,Poor,1.82
+STU1233,"Jackson Anderson",23,"Atlanta","Information Technology",5.9,83.4,85,2024-05-27,Excellent,1.33
+STU1234,"Lin Rodriguez",20,"Los Angeles","Business Analytics",4.8,91.3,73,2024-08-06,Good,1.38
+STU1235,"Santiago Deshmukh",18,"Seattle","Electrical Engineering",3.2,54.9,48,2023-06-28,Poor,1.3
+STU1236,"Aiden Johnson",25,"Denver","Data Science",4.9,67.2,69,2024-05-15,Good,1.28
+STU1237,"Kabir Miller",20,"Los Angeles","Computer Science",5.2,87.6,81,2024-01-12,Excellent,1.42
+STU1238,"Kabir Wilson",22,"Philadelphia","Information Technology",5.6,55.1,63,2024-05-04,Average,1.03
+STU1239,"Yuki Sanchez",22,"Chicago","Information Technology",8.9,92.9,99,2024-08-03,Excellent,1.05
+STU1240,"Chen Gupta",24,"New York","Business Analytics",4.3,46.2,58,2023-02-14,Average,1.21
+STU1241,"Charlotte Watanabe",20,"Los Angeles","Business Analytics",5.5,82.1,79,2024-04-18,Good,1.32
+STU1242,"Elijah Thomas",24,"Philadelphia","Data Science",6.7,83.9,81,2024-08-07,Excellent,1.13
+STU1243,"Ethan Thompson",19,"San Antonio","Electrical Engineering",6.6,52.7,72,2023-07-28,Good,1.01
+STU1244,"Xiu Rodriguez",25,"San Diego","Mechanical Engineering",7.7,59.6,77,2023-08-04,Good,0.94
+STU1245,"Victoria Williams",22,"Chicago","Information Technology",2.9,71.8,61,2024-12-16,Average,1.79
+STU1246,"Sakura Chen",19,"Atlanta","Information Technology",9,84.5,91,2023-11-15,Excellent,0.96
+STU1247,"Scarlett Tanaka",25,"Chicago","Information Technology",8.7,72.9,87,2023-02-06,Excellent,0.95
+STU1248,"Rohan Wilson",19,"New York","Mechanical Engineering",2.1,88.1,59,2023-04-18,Average,2.27
+STU1249,"Ethan Takahashi",21,"San Francisco","Computer Science",7.9,65.3,75,2023-09-19,Good,0.89
+STU1250,"Samuel Thomas",25,"Austin","Electrical Engineering",5.2,45.6,55,2024-03-11,Average,0.96
+STU1251,"Hao Lewis",21,"Austin","Business Analytics",1.2,56.2,47,2023-02-01,Poor,2.76
+STU1252,"Aarav Singh",20,"Phoenix","Mechanical Engineering",8.3,80.4,92,2023-07-01,Excellent,1.05
+STU1253,"Victoria Anderson",23,"San Diego","Mechanical Engineering",2,63.2,49,2024-07-08,Poor,1.96
+STU1254,"Isabella Clark",24,"San Diego","Electrical Engineering",4.7,61.8,64,2024-01-09,Average,1.23
+STU1255,"Emily Williams",22,"San Antonio","Electrical Engineering",6.5,53.4,71,2023-12-04,Good,1.01
+STU1256,"Charlotte Taylor",22,"Philadelphia","Business Analytics",3.6,49.1,48,2024-09-14,Poor,1.17
+STU1257,"Elena Nair",25,"Chicago","Business Analytics",1.3,82.2,58,2023-08-04,Average,3.22
+STU1258,"Dev Clark",23,"Atlanta","Electrical Engineering",7.5,69.7,81,2024-09-17,Excellent,1.01
+STU1259,"Hao Chen",19,"Denver","Electrical Engineering",6.7,88.9,85,2024-05-16,Excellent,1.18
+STU1260,"Henry Tanaka",20,"Philadelphia","Business Analytics",3.6,95,70,2024-07-01,Good,1.71
+STU1261,"Daniel Gupta",21,"Philadelphia","Electrical Engineering",7.7,53,80,2024-03-01,Excellent,0.98
+STU1262,"Matthew Takahashi",19,"San Antonio","Business Analytics",8.1,52.1,81,2024-12-04,Excellent,0.94
+STU1263,"Kabir Wilson",23,"San Diego","Business Analytics",8.3,77.6,83,2023-05-16,Excellent,0.94
+STU1264,"Mila Garcia",19,"Philadelphia","Mechanical Engineering",4,88.6,73,2024-01-27,Good,1.62
+STU1265,"Abigail Lewis",18,"Denver","Electrical Engineering",4.3,78.2,76,2023-02-21,Good,1.58
+STU1266,"Ethan Rao",21,"Phoenix","Information Technology",4.2,61.7,68,2023-07-11,Good,1.45
+STU1267,"Olivia Lee",22,"Dallas","Data Science",8.8,46.1,79,2024-12-01,Good,0.85
+STU1268,"Liam Sharma",22,"San Diego","Business Analytics",8.1,90.7,89,2023-06-28,Excellent,1.03
+STU1269,"Emily Iyer",19,"Phoenix","Data Science",3.8,78.6,62,2024-10-28,Average,1.44
+STU1270,"Liam Davis",19,"San Antonio","Computer Science",3,65,54,2024-04-21,Average,1.54
+STU1271,"Abigail Gupta",19,"Los Angeles","Information Technology",8,67,79,2023-07-14,Good,0.93
+STU1272,"Jun Liu",23,"New York","Computer Science",3.8,51.9,53,2024-08-02,Average,1.23
+STU1273,"Lin Zhang",23,"Dallas","Mechanical Engineering",7.2,68.7,79,2024-11-22,Good,1.03
+STU1274,"Rohan Thomas",21,"Houston","Computer Science",8.9,92.7,99,2024-12-21,Excellent,1.05
+STU1275,"Avery Wang",20,"Chicago","Computer Science",9,67,79,2023-08-03,Good,0.83
+STU1276,"Aiden Wilson",23,"Austin","Electrical Engineering",2,88.8,62,2024-02-18,Average,2.48
+STU1277,"Rohan Johnson",25,"San Antonio","Information Technology",7.3,91.3,85,2024-04-12,Excellent,1.09
+STU1278,"Camila Hernandez",24,"Chicago","Information Technology",7.9,47.5,79,2024-06-20,Good,0.94
+STU1279,"Kabir Sato",22,"Chicago","Business Analytics",8.2,48.8,69,2023-09-27,Good,0.79
+STU1280,"Mei Harris",21,"Phoenix","Information Technology",7.8,94.2,89,2024-02-01,Excellent,1.07
+STU1281,"Kabir Lee",23,"Seattle","Computer Science",5.2,78.9,76,2023-08-15,Good,1.33
+STU1282,"Arjun Rodriguez",18,"Seattle","Electrical Engineering",6.3,88.2,84,2024-02-09,Excellent,1.24
+STU1283,"Xiu Gonzalez",19,"Philadelphia","Business Analytics",7.3,79,82,2023-01-07,Excellent,1.05
+STU1284,"David Jones",21,"San Antonio","Computer Science",5.6,84.7,81,2024-09-02,Excellent,1.33
+STU1285,"Hao Takahashi",23,"San Francisco","Business Analytics",1.1,76.4,50,2024-01-07,Average,3.13
+STU1286,"Avery Zhang",18,"Phoenix","Mechanical Engineering",2.3,77.2,56,2024-08-16,Average,2
+STU1287,"Priya Takahashi",24,"Denver","Electrical Engineering",5.7,96.4,85,2023-05-26,Excellent,1.37
+STU1288,"Yuki Sanchez",18,"San Antonio","Electrical Engineering",5.2,45,60,2024-01-11,Average,1.05
+STU1289,"Lin Johnson",22,"Boston","Data Science",5.5,66.3,68,2024-06-17,Good,1.13
+STU1290,"Rohan Thomas",21,"San Diego","Mechanical Engineering",2.3,91.4,60,2023-02-20,Average,2.14
+STU1291,"Daniel Verma",24,"Boston","Information Technology",7.2,79.5,81,2023-09-09,Excellent,1.05
+STU1292,"Hiroshi Martinez",19,"New York","Business Analytics",5.5,77.8,74,2024-02-26,Good,1.23
+STU1293,"Liam Smith",22,"New York","Business Analytics",8,47.3,72,2023-07-27,Good,0.85
+STU1294,"Mariana Wang",21,"Phoenix","Business Analytics",3.9,49.4,49,2023-07-17,Poor,1.11
+STU1295,"Elijah Smith",23,"San Francisco","Computer Science",7.1,89.1,93,2023-03-05,Excellent,1.22
+STU1296,"Camila Clark",19,"San Francisco","Data Science",3.5,49.6,55,2023-04-10,Average,1.38
+STU1297,"Santiago Suzuki",22,"Atlanta","Mechanical Engineering",8,94.1,90,2024-02-23,Excellent,1.06
+STU1298,"Amelia Johnson",21,"New York","Computer Science",6.9,77.8,81,2024-04-25,Excellent,1.09
+STU1299,"Samuel White",22,"San Francisco","Business Analytics",1.3,75.8,49,2024-10-10,Poor,2.72
+STU1300,"Ying Miller",24,"Los Angeles","Information Technology",8,83.2,90,2024-02-16,Excellent,1.06
+STU1301,"Aria Takahashi",19,"Atlanta","Data Science",1.6,75.4,58,2024-12-18,Average,2.76
+STU1302,"Alejandro Martin",21,"Dallas","Mechanical Engineering",6.3,49.3,63,2024-11-18,Average,0.93
+STU1303,"Reyansh Lopez",23,"Philadelphia","Electrical Engineering",8.6,48.2,77,2024-02-12,Good,0.85
+STU1304,"Carlos Brown",22,"New York","Data Science",3.8,59.3,53,2023-09-01,Average,1.23
+STU1305,"Chen Zhang",21,"Phoenix","Data Science",7,55.7,78,2023-11-21,Good,1.04
+STU1306,"Mariana Iyer",24,"Philadelphia","Data Science",6.6,74.6,84,2024-09-27,Excellent,1.18
+STU1307,"Sofia Wilson",25,"Chicago","Business Analytics",2.2,61.1,50,2023-04-18,Average,1.85
+STU1308,"Harper Robinson",18,"Atlanta","Business Analytics",8.2,72.5,86,2024-07-07,Excellent,0.99
+STU1309,"Chen Moore",24,"Boston","Mechanical Engineering",6.6,85.8,77,2023-05-22,Good,1.08
+STU1310,"Evelyn Smith",25,"Seattle","Computer Science",1.5,58.3,54,2023-03-01,Average,2.7
+STU1311,"Samuel Smith",24,"Seattle","Computer Science",6.4,77.2,84,2023-05-22,Excellent,1.22
+STU1312,"Emily Sanchez",19,"Atlanta","Mechanical Engineering",5.2,59.5,67,2023-10-13,Good,1.18
+STU1313,"Carlos Suzuki",20,"San Antonio","Information Technology",6.3,82.4,80,2024-01-24,Excellent,1.18
+STU1314,"Daniel Iyer",21,"Austin","Mechanical Engineering",6.4,47.2,62,2023-12-24,Average,0.9
+STU1315,"Chen Suzuki",22,"Dallas","Data Science",7.1,80.9,80,2024-06-17,Excellent,1.05
+STU1316,"Matthew Harris",22,"Seattle","Computer Science",5.3,56.9,66,2023-04-17,Good,1.14
+STU1317,"Henry Perez",21,"New York","Information Technology",4.8,68.1,66,2023-12-04,Good,1.25
+STU1318,"Aarav Johnson",22,"Phoenix","Computer Science",9,73.8,89,2023-02-21,Excellent,0.94
+STU1319,"Sakura Martin",19,"Phoenix","Information Technology",3.2,67.2,65,2023-09-26,Good,1.76
+STU1320,"Liam Walker",21,"Dallas","Business Analytics",6.3,63.4,78,2023-11-04,Good,1.15
+STU1321,"Ella Clark",22,"Boston","Electrical Engineering",7.5,69.6,86,2023-02-14,Excellent,1.07
+STU1322,"Kenji Rodriguez",24,"Boston","Information Technology",4.7,90.9,82,2024-10-11,Excellent,1.58
+STU1323,"Yuki Watanabe",25,"Boston","Business Analytics",7.6,64.5,75,2024-04-13,Good,0.93
+STU1324,"Ananya Liu",21,"Houston","Electrical Engineering",7.4,45.7,64,2024-04-13,Average,0.81
+STU1325,"Lin Perez",19,"Dallas","Information Technology",6.3,51.5,62,2023-01-16,Average,0.91
+STU1326,"Valentina Iyer",22,"Chicago","Electrical Engineering",5.3,49.1,57,2024-11-21,Average,0.98
+STU1327,"Charlotte Wang",23,"Austin","Electrical Engineering",5.3,87.7,81,2024-01-05,Excellent,1.4
+STU1328,"Sofia Rao",23,"Philadelphia","Mechanical Engineering",4.8,88.4,74,2023-03-02,Good,1.4
+STU1329,"Sakura Wang",25,"San Diego","Mechanical Engineering",4.1,48.5,50,2024-02-14,Average,1.09
+STU1330,"Carlos Smith",24,"San Antonio","Data Science",5.7,65,66,2023-12-07,Good,1.06
+STU1331,"Lucas Gupta",25,"Seattle","Information Technology",4.8,71.2,76,2024-09-12,Good,1.43
+STU1332,"Evelyn Zhang",22,"Houston","Mechanical Engineering",8.7,94.3,99,2024-08-09,Excellent,1.08
+STU1333,"Mariana Deshmukh",21,"Chicago","Information Technology",5.6,63.3,64,2023-10-08,Average,1.05
+STU1334,"Rohan Watanabe",21,"Phoenix","Computer Science",3.1,85.4,70,2024-04-08,Good,1.94
+STU1335,"Mason Taylor",19,"New York","Data Science",7.6,55.9,77,2024-12-23,Good,0.95
+STU1336,"Noah Sato",18,"San Antonio","Computer Science",1.3,59.9,46,2024-12-24,Poor,2.56
+STU1337,"Ella Tanaka",18,"Austin","Mechanical Engineering",4.2,54.5,52,2023-05-05,Average,1.11
+STU1338,"Oliver Rao",19,"San Antonio","Business Analytics",5.7,72.9,72,2024-10-16,Good,1.16
+STU1339,"Emma Rao",21,"Atlanta","Electrical Engineering",5.8,86.4,75,2023-01-14,Good,1.19
+STU1340,"Ethan Rodriguez",18,"Phoenix","Business Analytics",4.9,64,67,2024-09-20,Good,1.24
+STU1341,"Emma Singh",20,"New York","Information Technology",7.6,68.9,80,2024-08-04,Excellent,0.99
+STU1342,"Abigail Brown",18,"New York","Computer Science",7.5,66.2,75,2024-09-24,Good,0.94
+STU1343,"Benjamin Harris",20,"Denver","Computer Science",1.7,91.3,70,2024-09-13,Good,3.18
+STU1344,"Harper Takahashi",18,"San Antonio","Electrical Engineering",1.8,75.1,59,2023-02-03,Average,2.57
+STU1345,"Avery Thompson",22,"San Diego","Computer Science",3.3,85,64,2024-07-14,Average,1.68
+STU1346,"Victoria Jackson",19,"Atlanta","Business Analytics",7.4,60,78,2024-02-28,Good,0.99
+STU1347,"Sebastian Iyer",25,"Los Angeles","Electrical Engineering",1.2,69.3,49,2024-09-03,Poor,2.88
+STU1348,"Olivia Perez",20,"Denver","Information Technology",5.6,66.1,72,2023-02-27,Good,1.18
+STU1349,"Aria Martin",20,"New York","Electrical Engineering",2.7,55.6,51,2024-05-26,Average,1.59
+STU1350,"Emma Chen",23,"Seattle","Mechanical Engineering",2.3,82.8,59,2024-02-19,Average,2.11
+STU1351,"Carlos Robinson",19,"Austin","Mechanical Engineering",3.3,95.1,66,2023-12-25,Good,1.74
+STU1352,"Reyansh Miller",20,"Denver","Information Technology",8.2,55.5,79,2024-02-24,Good,0.91
+STU1353,"Lucia Miller",24,"San Francisco","Business Analytics",1.8,93.2,70,2023-12-12,Good,3.04
+STU1354,"Emma Ramirez",23,"San Diego","Computer Science",1,95.5,57,2024-09-24,Average,3.8
+STU1355,"Diya Rodriguez",24,"Atlanta","Electrical Engineering",4.5,91.3,70,2023-01-09,Good,1.4
+STU1356,"Evelyn Iyer",25,"Phoenix","Business Analytics",4.4,78,74,2023-08-25,Good,1.51
+STU1357,"Samuel Watanabe",19,"New York","Business Analytics",3.3,98.7,72,2024-11-12,Good,1.89
+STU1358,"Lucas Jones",20,"Seattle","Computer Science",4.4,86.5,69,2023-07-26,Good,1.41
+STU1359,"Sakura Harris",22,"Phoenix","Computer Science",6.8,68.7,79,2024-11-20,Good,1.08
+STU1360,"Ying Jones",22,"Seattle","Mechanical Engineering",7,82.3,81,2024-02-05,Excellent,1.08
+STU1361,"Dev Harris",21,"Los Angeles","Data Science",4.5,72.6,69,2024-04-07,Good,1.38
+STU1362,"Ananya Takahashi",21,"Dallas","Business Analytics",5.6,96.7,77,2023-04-12,Good,1.26
+STU1363,"Ananya Takahashi",20,"Phoenix","Data Science",8.6,77.8,91,2024-01-20,Excellent,1
+STU1364,"Ananya Li",23,"Philadelphia","Electrical Engineering",1.4,81,64,2023-11-24,Average,3.37
+STU1365,"Priya Sanchez",25,"Austin","Information Technology",5.5,85.6,78,2023-04-18,Good,1.3
+STU1366,"Abigail Nair",24,"Chicago","Business Analytics",4.9,62.7,72,2024-02-17,Good,1.33
+STU1367,"Valentina Johnson",23,"Houston","Mechanical Engineering",7.9,89.4,94,2023-12-10,Excellent,1.12
+STU1368,"Reyansh Liu",23,"Houston","Mechanical Engineering",3.2,66.9,60,2023-08-27,Average,1.62
+STU1369,"Joseph Taylor",25,"New York","Information Technology",8.5,68.4,88,2023-01-12,Excellent,0.98
+STU1370,"Reyansh Taylor",19,"Phoenix","Electrical Engineering",4.6,75.1,70,2024-12-10,Good,1.37
+STU1371,"Mila Watanabe",21,"Denver","Electrical Engineering",3.3,72.1,68,2023-10-26,Good,1.79
+STU1372,"Lin Martinez",18,"San Diego","Computer Science",8,72.5,87,2024-05-22,Excellent,1.02
+STU1373,"Kenji Thompson",22,"New York","Data Science",4.1,69.6,58,2024-07-11,Average,1.26
+STU1374,"Aiden Rao",22,"New York","Mechanical Engineering",2.5,78.6,56,2024-06-04,Average,1.87
+STU1375,"Aarav Suzuki",25,"Los Angeles","Mechanical Engineering",8.2,52.5,74,2024-08-07,Good,0.85
+STU1376,"Mason Wang",21,"Chicago","Mechanical Engineering",3.2,50.6,55,2023-04-01,Average,1.49
+STU1377,"Ying Martinez",24,"San Antonio","Data Science",5.4,64,71,2024-02-05,Good,1.2
+STU1378,"Daniel Williams",25,"Philadelphia","Business Analytics",5.8,93.9,80,2023-06-11,Excellent,1.27
+STU1379,"Lucia Lee",21,"Houston","Data Science",6.5,49.4,63,2024-10-26,Average,0.9
+STU1380,"Ying Tanaka",23,"Dallas","Business Analytics",8.8,92.5,79,2023-05-18,Good,0.85
+STU1381,"Reyansh Hernandez",25,"San Francisco","Data Science",5.3,66.1,62,2024-05-24,Average,1.07
+STU1382,"Scarlett Lee",18,"Seattle","Information Technology",2.7,97.6,66,2024-08-18,Good,2.06
+STU1383,"Mariana Rodriguez",24,"Los Angeles","Information Technology",1.3,97.4,64,2024-10-03,Average,3.56
+STU1384,"Sofia Smith",19,"San Antonio","Computer Science",3.4,54.7,52,2024-02-04,Average,1.33
+STU1385,"Kenji Lewis",18,"Philadelphia","Computer Science",4.4,64.7,70,2024-05-20,Good,1.43
+STU1386,"Benjamin Suzuki",23,"Dallas","Data Science",3.5,46.5,56,2023-01-04,Average,1.4
+STU1387,"Evelyn Liu",22,"Philadelphia","Data Science",4.9,91.2,78,2023-01-24,Good,1.44
+STU1388,"Rohan Thompson",24,"Austin","Mechanical Engineering",8.3,90.1,91,2023-08-21,Excellent,1.03
+STU1389,"Wei Harris",25,"Dallas","Electrical Engineering",4.1,46.4,60,2024-08-10,Average,1.3
+STU1390,"Diya Rao",21,"Philadelphia","Electrical Engineering",6.4,45.1,61,2023-12-18,Average,0.88
+STU1391,"Isabella Patel",18,"Chicago","Mechanical Engineering",3.1,97.5,79,2024-12-10,Good,2.19
+STU1392,"Mia Walker",19,"Boston","Data Science",7.9,74.7,82,2024-02-09,Excellent,0.98
+STU1393,"Mila Watanabe",22,"New York","Computer Science",4.5,55.8,58,2024-04-28,Average,1.16
+STU1394,"Aarav Gupta",21,"San Diego","Information Technology",1.4,64.2,46,2023-12-03,Poor,2.42
+STU1395,"Isha Tanaka",25,"San Diego","Data Science",3.4,54.8,57,2023-03-17,Average,1.46
+STU1396,"Chen Suzuki",20,"Atlanta","Electrical Engineering",3.9,47,49,2023-09-16,Poor,1.11
+STU1397,"Hao Lopez",20,"Phoenix","Computer Science",8,75.7,88,2024-03-15,Excellent,1.04
+STU1398,"Sophia Sharma",25,"Dallas","Data Science",3.3,72.3,63,2023-05-22,Average,1.66
+STU1399,"Reyansh White",21,"Dallas","Mechanical Engineering",1.3,49.9,41,2024-09-25,Poor,2.28
+STU1400,"Ella Tanaka",21,"New York","Information Technology",3.4,55.7,51,2023-04-09,Average,1.31
+STU1401,"Hao Iyer",22,"San Diego","Computer Science",4.3,50.8,56,2023-03-14,Average,1.17
+STU1402,"Joseph Rodriguez",22,"Austin","Mechanical Engineering",1.3,96.3,64,2023-12-16,Average,3.56
+STU1403,"Olivia Johnson",20,"Philadelphia","Business Analytics",8.3,89.5,87,2024-10-27,Excellent,0.99
+STU1404,"Lucia Singh",22,"Denver","Information Technology",3.1,75.5,56,2024-04-07,Average,1.56
+STU1405,"Jun Ramirez",18,"Austin","Business Analytics",8.7,55.5,73,2023-01-06,Good,0.79
+STU1406,"Sofia Harris",21,"Atlanta","Computer Science",3.4,46.7,46,2023-04-02,Poor,1.18
+STU1407,"Abigail Williams",20,"Houston","Electrical Engineering",4.3,70.2,71,2024-04-20,Good,1.48
+STU1408,"Avery Hernandez",23,"Houston","Business Analytics",4.1,67.2,68,2023-06-11,Good,1.48
+STU1409,"Oliver Rao",23,"Chicago","Electrical Engineering",1.4,66.8,54,2023-05-07,Average,2.84
+STU1410,"Kenji Lee",23,"Phoenix","Information Technology",4.6,66.2,65,2024-09-11,Good,1.27
+STU1411,"Sneha Singh",18,"Atlanta","Electrical Engineering",8,54.7,72,2023-11-18,Good,0.85
+STU1412,"Mariana Jackson",20,"Seattle","Computer Science",7,73.2,80,2023-07-02,Excellent,1.07
+STU1413,"Ella Taylor",18,"San Diego","Data Science",8.6,95.1,98,2023-03-26,Excellent,1.08
+STU1414,"Amelia Verma",22,"Philadelphia","Electrical Engineering",1.4,49.5,50,2024-10-17,Average,2.63
+STU1415,"Yuki Liu",19,"Houston","Information Technology",8.7,97.6,94,2024-07-02,Excellent,1.02
+STU1416,"Elijah Perez",18,"San Antonio","Information Technology",5.1,80.4,76,2024-04-24,Good,1.36
+STU1417,"Priya Sharma",25,"Los Angeles","Data Science",4.6,83.3,74,2024-12-24,Good,1.45
+STU1418,"Oliver Miller",22,"Houston","Electrical Engineering",3.3,63.3,54,2023-11-26,Average,1.42
+STU1419,"Kenji Wilson",20,"Seattle","Information Technology",6.7,53.6,66,2024-07-22,Good,0.92
+STU1420,"Aria Gonzalez",24,"Boston","Electrical Engineering",6.6,79.4,81,2024-09-27,Excellent,1.14
+STU1421,"Noah Lee",21,"Phoenix","Computer Science",3.5,55.8,51,2023-02-04,Average,1.27
+STU1422,"Harper Perez",20,"New York","Business Analytics",2,46.1,39,2023-07-08,Poor,1.56
+STU1423,"Jackson Johnson",22,"Seattle","Information Technology",3.8,69.4,65,2023-11-14,Good,1.51
+STU1424,"Amelia Perez",18,"Los Angeles","Business Analytics",5.8,52.8,68,2024-10-09,Good,1.08
+STU1425,"Rohan Clark",23,"Denver","Electrical Engineering",3.8,89.5,75,2024-12-27,Good,1.74
+STU1426,"Olivia Robinson",25,"San Francisco","Data Science",1.1,84.7,54,2024-11-02,Average,3.38
+STU1427,"Charlotte Nair",18,"Los Angeles","Electrical Engineering",7.1,85.6,84,2024-08-02,Excellent,1.11
+STU1428,"Isha Garcia",18,"Seattle","Business Analytics",8.6,53.3,79,2023-04-11,Good,0.87
+STU1429,"Mei Sanchez",21,"Boston","Data Science",2.9,49,44,2023-05-07,Poor,1.29
+STU1430,"Scarlett Li",19,"Atlanta","Data Science",3.8,77.8,72,2023-02-26,Good,1.67
+STU1431,"Liam Iyer",18,"Philadelphia","Computer Science",5.2,77,71,2024-02-04,Good,1.25
+STU1432,"Jackson Jackson",24,"Boston","Electrical Engineering",6.1,47.6,67,2023-11-17,Good,1.02
+STU1433,"Hao Patel",25,"Chicago","Electrical Engineering",8.8,60.9,82,2023-10-15,Excellent,0.88
+STU1434,"Aiden Garcia",18,"Houston","Business Analytics",6.3,84,84,2024-02-23,Excellent,1.24
+STU1435,"Sofia Nair",20,"San Diego","Computer Science",7.3,58.1,76,2024-01-21,Good,0.97
+STU1436,"Ying Moore",24,"Philadelphia","Business Analytics",2.6,66.3,51,2023-05-12,Average,1.65
+STU1437,"Jun Gupta",25,"San Francisco","Electrical Engineering",8.4,51.9,70,2024-09-28,Good,0.79
+STU1438,"Avery Gonzalez",25,"Boston","Computer Science",3.1,57.9,56,2024-06-07,Average,1.56
+STU1439,"Sakura Singh",21,"Chicago","Mechanical Engineering",6,71.7,70,2023-04-06,Good,1.08
+STU1440,"Victoria Jones",25,"Chicago","Data Science",8.3,66.2,77,2023-09-07,Good,0.88
+STU1441,"Xiu Perez",25,"Denver","Computer Science",6.3,78.7,72,2024-08-19,Good,1.06
+STU1442,"Wei Anderson",21,"Chicago","Computer Science",7.6,54.4,71,2023-04-13,Good,0.88
+STU1443,"Mei Zhang",25,"Philadelphia","Mechanical Engineering",2.6,50.3,48,2024-06-04,Poor,1.55
+STU1444,"Ananya Suzuki",18,"Dallas","Electrical Engineering",5.4,97.8,84,2023-03-18,Excellent,1.42
+STU1445,"Noah Gupta",21,"Atlanta","Electrical Engineering",4,45.9,48,2024-10-22,Poor,1.07
+STU1446,"Elizabeth Rao",21,"Chicago","Data Science",4,89.9,74,2023-09-09,Good,1.64
+STU1447,"Yuki Hernandez",24,"San Antonio","Electrical Engineering",5.2,92.8,84,2024-10-21,Excellent,1.47
+STU1448,"Oliver Thompson",25,"San Francisco","Mechanical Engineering",8,77.9,80,2024-07-21,Excellent,0.94
+STU1449,"Dev Miller",25,"Chicago","Information Technology",1.2,54.3,39,2024-12-09,Poor,2.29
+STU1450,"Sneha Liu",24,"San Francisco","Business Analytics",2.3,95.2,65,2024-11-14,Good,2.32
+STU1451,"Lucia Hernandez",22,"San Francisco","Mechanical Engineering",8.2,73.7,89,2024-12-25,Excellent,1.02
+STU1452,"Amelia Singh",18,"San Francisco","Computer Science",6.8,83.1,85,2023-10-20,Excellent,1.16
+STU1453,"Elijah Nair",23,"Atlanta","Information Technology",1.3,82.4,61,2023-02-15,Average,3.39
+STU1454,"David Harris",24,"San Antonio","Data Science",1.3,64.9,56,2024-10-24,Average,3.11
+STU1455,"Mateo Smith",21,"Los Angeles","Business Analytics",1.4,45.7,46,2023-11-03,Poor,2.42
+STU1456,"Evelyn Davis",25,"Austin","Data Science",7,86,86,2024-01-13,Excellent,1.15
+STU1457,"Mei Wang",21,"San Francisco","Electrical Engineering",7.9,83,82,2023-06-06,Excellent,0.98
+STU1458,"Chen Verma",22,"Chicago","Electrical Engineering",5.9,81.8,72,2024-09-03,Good,1.13
+STU1459,"Elizabeth Nair",19,"Denver","Computer Science",8.1,83.5,87,2024-04-22,Excellent,1.01
+STU1460,"Sofia Jones",24,"Chicago","Mechanical Engineering",8.7,51.4,81,2024-08-16,Excellent,0.88
+STU1461,"Emma Lopez",19,"Seattle","Data Science",8.8,60.7,76,2024-12-07,Good,0.82
+STU1462,"Noah Garcia",18,"Chicago","Data Science",1.1,52.4,48,2024-06-05,Poor,3
+STU1463,"Jun Clark",23,"Austin","Electrical Engineering",8.3,55.7,79,2023-12-12,Good,0.9
+STU1464,"Jun Wilson",23,"San Diego","Business Analytics",6.7,67.9,75,2023-01-04,Good,1.04
+STU1465,"Aarav Sato",18,"New York","Computer Science",6.7,78.1,80,2024-01-04,Excellent,1.11
+STU1466,"Elena Suzuki",22,"San Francisco","Mechanical Engineering",3.6,73.4,59,2024-11-13,Average,1.44
+STU1467,"Olivia Lee",23,"Atlanta","Business Analytics",4.4,81.1,75,2024-09-11,Good,1.53
+STU1468,"Mateo Harris",24,"Chicago","Mechanical Engineering",5.7,84.2,84,2023-10-09,Excellent,1.35
+STU1469,"Ananya Gupta",18,"Austin","Information Technology",7,82,90,2024-01-05,Excellent,1.2
+STU1470,"Noah Hernandez",25,"Austin","Business Analytics",6.6,77.6,80,2024-06-15,Excellent,1.13
+STU1471,"Ying Gupta",25,"Chicago","Business Analytics",2.7,48.2,51,2024-01-08,Average,1.59
+STU1472,"Emma Ramirez",24,"Philadelphia","Information Technology",7.2,59,77,2024-02-06,Good,1
+STU1473,"Joseph Wilson",24,"Chicago","Data Science",1.8,89,62,2023-12-05,Average,2.7
+STU1474,"Sakura Chen",25,"San Diego","Data Science",2.3,55.6,48,2023-08-16,Poor,1.71
+STU1475,"Rohan Brown",20,"Austin","Computer Science",1.1,89.8,66,2023-07-04,Good,4.13
+STU1476,"Aarav Davis",18,"Los Angeles","Computer Science",2.8,92.8,75,2024-09-25,Good,2.27
+STU1477,"Sneha Liu",21,"Seattle","Computer Science",1.2,83.8,60,2023-12-23,Average,3.53
+STU1478,"Kenji Deshmukh",19,"Los Angeles","Electrical Engineering",1.1,98,59,2024-12-15,Average,3.69
+STU1479,"Ethan Thompson",19,"Chicago","Information Technology",6.2,66.5,76,2023-04-08,Good,1.13
+STU1480,"Matthew Gonzalez",18,"Austin","Business Analytics",4.1,56.4,65,2024-08-17,Good,1.41
+STU1481,"Priya Thomas",25,"Phoenix","Business Analytics",4,61.1,54,2023-12-28,Average,1.2
+STU1482,"Henry Rao",24,"Seattle","Computer Science",8.8,95.5,94,2024-05-25,Excellent,1.01
+STU1483,"Kenji Jackson",20,"Austin","Mechanical Engineering",7.6,58.9,69,2023-04-13,Good,0.85
+STU1484,"Elijah Lopez",19,"Denver","Mechanical Engineering",6.4,64.5,68,2023-02-02,Good,0.99
+STU1485,"Matthew Walker",21,"Dallas","Data Science",7,49.4,66,2023-05-10,Good,0.88
+STU1486,"Valentina Wang",24,"Phoenix","Computer Science",8.5,68.8,82,2023-07-01,Excellent,0.91
+STU1487,"Benjamin Garcia",22,"Phoenix","Mechanical Engineering",5.1,85.8,71,2023-01-11,Good,1.27
+STU1488,"Mei Sharma",23,"Chicago","Information Technology",5.7,67.7,69,2023-01-07,Good,1.11
+STU1489,"Camila Clark",18,"Phoenix","Data Science",3.3,63.5,59,2023-12-25,Average,1.55
+STU1490,"Jackson Clark",23,"Houston","Business Analytics",4.6,48.5,56,2024-04-14,Average,1.1
+STU1491,"Harper Perez",19,"Los Angeles","Electrical Engineering",1.5,73.9,61,2023-12-03,Average,3.05
+STU1492,"Sneha Rao",24,"Houston","Data Science",4.8,74.7,65,2024-01-17,Good,1.23
+STU1493,"Benjamin Garcia",18,"Phoenix","Data Science",1.6,92.1,66,2024-06-28,Good,3.14
+STU1494,"Isabella Ramirez",22,"San Francisco","Mechanical Engineering",7.1,45.4,70,2023-07-16,Good,0.92
+STU1495,"Ying Miller",22,"Dallas","Computer Science",1.6,79.7,62,2024-06-21,Average,2.95
+STU1496,"Mila Lee",20,"San Francisco","Information Technology",8.8,86.1,93,2023-02-13,Excellent,1
+STU1497,"Ethan Robinson",19,"Philadelphia","Mechanical Engineering",3.1,67.8,55,2024-07-06,Average,1.53
+STU1498,"Elena Anderson",25,"New York","Information Technology",6.4,56,63,2023-09-26,Average,0.91
+STU1499,"Abigail Chen",18,"Atlanta","Mechanical Engineering",7,61.9,73,2024-11-13,Good,0.97
+STU1500,"Santiago Garcia",25,"Atlanta","Mechanical Engineering",2.1,64.6,47,2024-07-16,Poor,1.81
